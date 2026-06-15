@@ -1,0 +1,215 @@
+/* ========================= */
+/* GLOBAL STYLES */
+/* ========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+body {
+  background: #f8fafc;
+  color: #ffffff;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ========================= */
+/* HOME PAGE */
+/* ========================= */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+
+  background: linear-gradient(
+    -45deg,
+    #2563eb,
+    #7c3aed,
+    #ec4899,
+    #f59e0b,
+    #10b981
+  );
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+.hero-card {
+  max-width: 700px;
+  text-align: center;
+  padding: 50px;
+  border-radius: 24px;
+
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(15px);
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+}
+
+.hero-card h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero-card p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.primary-btn {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 12px;
+  background: white;
+  color: #4f46e5;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  transform: translateY(-3px);
+}
+
+/* ========================= */
+/* LOGIN PAGE */
+/* ========================= */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+    -45deg,
+    #06b6d4,
+    #3b82f6,
+    #8b5cf6,
+    #ec4899,
+    #f97316
+  );
+
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+
+  padding: 40px;
+  border-radius: 24px;
+
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(15px);
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+
+  text-align: center;
+}
+
+.login-card h1,
+.login-card h2 {
+  margin-bottom: 10px;
+}
+
+.login-subtitle {
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 16px;
+
+  border: none;
+  border-radius: 10px;
+
+  font-size: 15px;
+}
+
+.login-card input:focus {
+  outline: 2px solid white;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 14px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: white;
+  color: #4f46e5;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  transform: translateY(-2px);
+}
+
+.register-text {
+  margin-top: 20px;
+}
+
+.register-text a {
+  color: #fde047;
+  font-weight: bold;
+}
+
+/* ========================= */
+/* ANIMATION */
+/* ========================= */
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .hero-card,
+  .login-card {
+    padding: 30px;
+  }
+
+  .hero-card h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-card p {
+    font-size: 1rem;
+  }
+}
